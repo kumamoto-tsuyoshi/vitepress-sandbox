@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  base: '/vitepress-sandbox/',
   title: 'なんかすごいプロダクト',
   description: 'なんかすごいプロダクトの仕様・設計ドキュメントです',
   lang: 'ja',
